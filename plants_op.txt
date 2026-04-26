@@ -1,0 +1,9 @@
+[nltk_data] Downloading package punkt to
+[nltk_data]     C:\Users\KIRTI\AppData\Roaming\nltk_data...
+[nltk_data]   Package punkt is already up-to-date!
+c:\Users\KIRTI\Downloads\rag.py:65: LangChainDeprecationWarning: The class HuggingFaceEmbeddings was deprecated in LangChain 0.2.2 and will be removed in 1.0. An updated version of the class exists in the :class:`~langchain-huggingface package and should be used instead. To use it run pip install -U :class:~langchain-huggingface` and import as from :class:~langchain_huggingface import HuggingFaceEmbeddings``.
+  embeddings = HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
+Device set to use cpu
+Photosynthesis is the process by which plants convert sunlight into chemical energy. It occurs in the leaves of plants, utilizing chloroplasts containing chlorophyll to absorb sunlight. The process uses carbon dioxide from the air and water absorbed through the roots via specialized tissues called xylem (water transport) and phloem (carbon dioxide transport). This conversion produces glucose, a form of sugar, which provides energy for the plant and oxygen as a byproduct. Photosynthesis is vital because it serves as the foundation of the food chain, providing energy for plants and nearly all other life on Earth.
+
+*Answer:* Photosynthesis is the process where plants use sunlight to convert carbon dioxide and water into glucose and oxygen, providing energy for the plant and supporting life on Earth.

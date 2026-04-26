@@ -1,0 +1,14 @@
+path: C:\Users\Khushi\Documents\NB\ML_proj\datasets\ml-FINAL\kooko.v1i.yolov8
+train: ml-FINAL/kooko.v1i.yolov8/train
+val: ml-FINAL/kooko.v1i.yolov8/valid
+test: ml-FINAL/kooko.v1i.yolov8/test
+
+nc: 24
+names: ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y']
+
+roboflow:
+  workspace: khushi-zda65
+  project: kooko-tvzmq
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/khushi-zda65/kooko-tvzmq/dataset/1
